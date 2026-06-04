@@ -1,0 +1,30 @@
+__pycache__/
+*.pyc
+outputs/
+data/raw_demo/
+data/flowers_split/
+data/flowers102_raw/
+.env
+.venv
+# Python cache
+__pycache__/
+*.pyc
+
+# PyCharm
+.idea/
+*.iml
+
+# Virtual environment
+.env
+.venv/
+venv/
+
+# Outputs and model files
+outputs/
+*.pth
+*.pt
+*.onnx
+
+# Dataset
+data/
+src/data/
